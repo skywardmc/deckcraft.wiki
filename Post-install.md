@@ -2,9 +2,9 @@ The pack can't do everything for you, but it tries it's best. There are a few ot
 
 ## Set TDP limit
 
-Currently, there is only one thing that you should do, and that is setting the TDP limit. This will make the battery last much longer while not affecting performance as it can already reach way over 60 frames:
+You should always set a TDP limit. This will make the battery last significantly longer while not affecting performance as it is already capable of reaching way over 60 FPS:
 1. While Minecraft is open, turn the "per-game profile" on in the power menu of quick settings.
-2. Turn on the TDP limit, and set it to something around 7. If you experience lag spikes, try turning it up a watt or two.
+2. Turn on the TDP limit, and set it to something around 7. If you experience lag spikes or instability, try turning it up a watt or two.
 
 ## Install CryoUtilities
 

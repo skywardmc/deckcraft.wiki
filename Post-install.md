@@ -13,6 +13,9 @@ You can also [install CryoUtilities](https://www.youtube.com/watch?v=KynHCZdqpKY
 ## Enable gyro controls
 
 If you like gyro controls, you can enable them in your controller settings on the Deck:
+
 1. While in-game, press `STEAM`, and head to the controller settings
 2. Choose template, and select "Gamepad with Gyro"
 3. Press `X` to apply the layout
+
+Now, while you hold your finger over the right joystick, it'll rotate the in-game camera with the Deck.

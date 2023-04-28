@@ -1,8 +1,8 @@
 Installing the pack is pretty easy to do - you'll need to enter desktop mode, open up the software center, install Prism Launcher, and then add it as a non-Steam game. After that, download the modpack.
 
-## Instructions
+## Prism Launcher
 
-How to install Prism on the Steam Deck:
+Prism Launcher is a third-party FOSS Minecraft launcher that makes it significantly easier to manage mods and modpacks. Instructions to install Prism on the Steam Deck:
 
 1. While the deck is turned on and in Gaming Mode, hold down the power button and select "Switch to Desktop."
 2. In the bottom panel, look for the 👜 "Discover" app.

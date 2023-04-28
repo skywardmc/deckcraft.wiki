@@ -5,7 +5,7 @@
 If you want to talk about the pack or have any questions, please use the [Discord server](https://discord.gg/36Tv44cYte)! However, if you are asking for a feature to be added or giving a bug report, use the [issue tracker](https://github.com/intergrav/DeckCraft/issues) instead. Thanks!
 
 ## How is the performance?
-Out of the box, it should maintain a stable 60 FPS. The pack limits framerate by default because the Steam Deck's internal refresh rate is 60.
+Out of the box, it should maintain a stable 60 FPS, although it can go much higher. The pack limits framerate by default because the Steam Deck's internal refresh rate is 60.
 Most modern shaders run great too! DeckCraft comes with a few pre-configured shaders so that you don't need to install them separately.
 
 ## Can I make a modpack with this?

@@ -1,4 +1,4 @@
-The pack can't do everything for you. There are a few other things I recommend doing after installation to boost your battery life, performance, and more.
+The pack can't do everything for you, but it tries it's best. There are a few other things I recommend doing after installation to improve your battery life, performance, and more.
 
 Currently, there is only one thing that you should do, and that is setting a TDP limit:
 1. While Minecraft is open, set the "per-game profile" in the power menu in quick settings.

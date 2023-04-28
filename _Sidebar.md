@@ -6,8 +6,11 @@
     - [How is the performance?](Frequently-Asked-Questions#how-is-the-performance)
     - [Can I make a modpack with this?](Frequently-Asked-Questions#can-i-make-a-modpack-with-this)
 - [Installation](Installation)
-    - [Instructions](Installation#instructions)
+    - [Prism Launcher](Installation#prism-launcher)
 - [Post install](Post-install)
+    - [Set TDP limit](Post-install#set-tdp-limit)
+    - [Install CryoUtilities](Post-install#install-cryoutilities)
+    - [Enable gyro controls](Post-install#enable-gyro-controls)
 
 ## External Links
 - [Discord Community](https://discord.gg/36Tv44cYte)

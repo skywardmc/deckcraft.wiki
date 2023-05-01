@@ -18,4 +18,4 @@ If you like gyro controls, you can enable them in your controller settings on th
 2. Choose template, and select "Gamepad with Gyro"
 3. Press `X` to apply the layout
 
-Now, while you hold your finger over the right joystick, it'll rotate the in-game camera with the Deck.
+Now, while you hold your finger over the right joystick or trackpad, it'll rotate the in-game camera with the Deck.

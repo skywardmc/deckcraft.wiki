@@ -4,7 +4,7 @@ The pack can't do everything for you, but it tries it's best. There are a few ot
 
 You should set a TDP limit. This will make the battery last significantly longer while not affecting performance as it is already capable of reaching way over 60 FPS:
 1. While Minecraft is open, turn the "per-game profile" on in the power menu of quick settings.
-2. Turn on the TDP limit, and set it to something around 7. If you experience lag spikes or instability, try turning it up a watt or two.
+2. Turn on the TDP limit, and set it to something around 7. If you experience lag spikes or instability, try turning it up a watt or two. If you are planning on using shaders, I'd recommend a limit of 9 or 10.
 
 ## Install CryoUtilities
 

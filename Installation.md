@@ -20,5 +20,6 @@ Prism is now installed. Now, we will install the pack.
 4. Press `STEAM` + `X` together to open the keyboard. Then, search for "DeckCraft."
 5. Tap on DeckCraft, select your preferred modpack version, and then install.
 6. DeckCraft is now setup! Simply tap "Launch" and it will launch the game.
+7. If you are on 1.19.4 or above, you will get a notice at the start of the game to download some libraries and calibrate your controller. Simply follow the on-screen instructions and you won't have to do this again.
 
 Check out [post-install](post-install) for extra installation instructions to possibly boost battery life, performance, and other things.

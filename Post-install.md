@@ -8,7 +8,7 @@ Setting a TDP limit can make the battery last longer while barely affecting perf
 1. While Minecraft is open, enable the "per-game profile" in the power menu of quick settings.
 2. Turn on the TDP limit.
     * With shaders: Set to atleast 10 watts
-    * Without shaders: Set to atleast 7 watts
+    * Without shaders: Set to atleast 6 watts
 
 ## Install CryoUtilities
 

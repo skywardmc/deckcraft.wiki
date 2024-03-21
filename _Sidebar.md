@@ -1,7 +1,6 @@
 ## Navigation
 - [Home](Home)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
-    - [Can this cause data corruption?](Frequently-Asked-Questions#can-this-cause-data-corruption)
     - [How can I provide feedback?](Frequently-Asked-Questions#how-can-i-provide-feedback)
     - [How is the performance?](Frequently-Asked-Questions#how-is-the-performance)
     - [Can I make a modpack with this?](Frequently-Asked-Questions#can-i-make-a-modpack-with-this)

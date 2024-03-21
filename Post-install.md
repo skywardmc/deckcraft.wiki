@@ -2,11 +2,23 @@ The pack can't do everything for you, but it tries it's best. There are a few ot
 
 ## Improving battery life
 
+Changing your max framerate will help battery life significantly at the cost of responsiveness. At lower framerates, the game will look a little more choppy. You can adjust this in your Steam Deck's quick settings after enabling the "per-game profile". You should set it to either 60, 45, or 30. I recommend to not adjust the max framerate or vSync option in video settings unless you know what you're doing.
+
 Setting a TDP limit can make the battery last longer while barely affecting performance if set correctly.
 1. While Minecraft is open, enable the "per-game profile" in the power menu of quick settings.
-2. Turn on the TDP limit. If you're using shaders, set it to atleast 9 watts. If you're not using shaders, around 5-8 watts should work fine.
-
-Also, changing your max framerate will help significantly at the cost of responsiveness. At lower framerates, the game will look a little more choppy. You can adjust this in your Steam Deck's quick settings after enabling the "per-game profile".
+2. Turn on the TDP limit and change based on this guide, shaders tested are Complementary Reimagined with all default settings. (note: this may vary and you might have to adjust it differently)
+    * **If running at max FPS of 90 (OLED MODEL ONLY)**
+        * With shaders: Set to atleast 10 watts
+        * Without shaders: Set to atleast 5 watts
+    * **If running at max FPS of 60**
+        * With shaders: Set to atleast 7 watts
+        * Without shaders: Set to atleast 5 watts
+    * **If running at max FPS of 45**
+        * With shaders: Set to atleast 6 watts
+        * Without shaders: Set to atleast 4 watts
+    * **If running at max FPS of 30**
+        * With shaders: Set to atleast 6 watts
+        * Without shaders: Set to atleast 4 watts
 
 ## Install CryoUtilities
 

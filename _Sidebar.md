@@ -9,7 +9,6 @@
 - [Post install](Post-install)
     - [Set TDP limit](Post-install#set-tdp-limit)
     - [Install CryoUtilities](Post-install#install-cryoutilities)
-    - [Enable gyro controls](Post-install#enable-gyro-controls)
 
 ## External Links
 - [Discord Community](https://discord.gg/36Tv44cYte)

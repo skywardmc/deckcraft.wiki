@@ -2,7 +2,7 @@ The pack can't do everything for you, but it tries it's best. There are a few ot
 
 ## Improving battery life
 
-Changing your max framerate will help battery life significantly at the cost of responsiveness. At lower framerates, the game will look a little more choppy. You can adjust this in your Steam Deck's quick settings after enabling the "per-game profile". You should set it to either 90 (OLED models only), 60, 45, or 30. I recommend to not adjust the max framerate or vSync option in Minecraft's video settings unless you know what you're doing.
+If you want longer playtime, changing your max framerate will help battery life significantly at the cost of responsiveness. At lower framerates, the game will look a little more choppy. You can adjust this in your Steam Deck's quick settings after enabling the "per-game profile". You should set it to either 90 (OLED models only), 60, 45, or 30. I recommend to not adjust the max framerate or vSync option in Minecraft's video settings unless you know what you're doing.
 
 Setting a TDP limit can make the battery last longer while barely affecting performance if set correctly.
 1. While Minecraft is open, enable the "per-game profile" in the power menu of quick settings.

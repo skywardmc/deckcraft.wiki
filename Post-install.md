@@ -7,7 +7,7 @@ If you want longer playtime, changing your max framerate will help battery life 
 Setting a TDP limit can make the battery last longer while barely affecting performance if set correctly.
 1. While Minecraft is open, enable the "per-game profile" in the power menu of quick settings.
 2. Turn on the TDP limit. For a smooth experience across most circumstances, set it to:
-    * With shaders: Set to atleast 10 watts
+    * With shaders: Set to atleast 9 watts
     * Without shaders: Set to atleast 6 watts
 
 ## Install CryoUtilities
